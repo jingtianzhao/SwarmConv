@@ -24,7 +24,7 @@ The adopted public datasets include 4-th Anti-UAV, DMIST-60, BU-TIV, and BAMBI.
 
 - **Official Dataset:** The original BAMBI dataset can be downloaded from the [official release](https://zenodo.org/records/15773102).
 
-- **Our Detection Version:** We select sequences 17, 138, 142, and 252, and derive the detection annotations from the original tracking annotations. The selected video segments are organized into training and test sets containing 1,301 and 978 frames, respectively. The detection annotations and dataset splits are available [google drive](https://drive.google.com/file/d/1rWcf1K9lsHcw-4GUHECwhc1epbx0pi42/view?usp=drive_link).
+- **Our Detection Version:** We select sequences 17, 138, 142, and 252, and derive the detection annotations from the original tracking annotations. The selected video segments are organized into training and test sets containing 1301 and 978 frames, respectively. The detection annotations and dataset splits are available [google drive](https://drive.google.com/file/d/1rWcf1K9lsHcw-4GUHECwhc1epbx0pi42/view?usp=drive_link).
 
 ## 2. Optimal Weight
 
