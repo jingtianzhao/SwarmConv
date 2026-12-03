@@ -18,7 +18,7 @@ The adopted public datasets include 4-th Anti-UAV, DMIST-60, BU-TIV, and BAMBI.
 
 - **Official Dataset:** The original BU-TIV dataset can be downloaded from the [official release](https://csr.bu.edu/BU-TIV/BUTIV.html).
 
-- **Our Detection Version:** We use Davis08-sparse and Davis08-sparse-dense as the training set, manually supplementing their original center-point annotations with bounding-box annotations. The Frio11 sequence is used as the test set with its officially provided bounding-box annotations. The corresponding annotations and dataset splits are available on [google drive](https://drive.google.com/file/d/1vDa8Rk0hsTcFGCPQd76T0AbBVt1y0TT6/view?usp=drive_link).
+- **Our Detection Version:** We use Davis08-sparse and Davis08-dense as the training set, manually supplementing their original center-point annotations with bounding-box annotations. The Frio11 sequence is used as the test set with its officially provided bounding-box annotations. The corresponding annotations and dataset splits are available on [google drive](https://drive.google.com/file/d/1vDa8Rk0hsTcFGCPQd76T0AbBVt1y0TT6/view?usp=drive_link).
 
 ### 4. BAMBI
 
