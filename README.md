@@ -32,6 +32,6 @@ The adopted public datasets include 4-th Anti-UAV, DMIST-60, BU-TIV, and BAMBI.
 |:---|:---|
 | USD | [Download](https://drive.google.com/file/d/1UaG4fV_w0n1iF6EwuicUOoch79wsJ2Gf/view?usp=drive_link) |
 | 4-th Anti-UAV | [Download](https://drive.google.com/file/d/1cpuk7oxoIiJtMGNczFVU_I1SRNlJwhX4/view?usp=drive_link)|
-| DMIST-60 | [Download](https://drive.google.com/drive/folders/13CvH9muxs-9fcgeSZJWraw1StWxE3zek) |
+| DMIST-60 | [Download](https://drive.google.com/file/d/1hUZHgDED5tnWaiBlwzGm-xAsqf6KIoyn/view?usp=drive_link)|
 | BU-TIV | [Single Head](https://drive.google.com/file/d/1xvzunVMzwbIn0ear1jWZsumZcuO8hfQ7/view?usp=drive_link)/[Double Head](https://drive.google.com/file/d/1AicRHrK-Lj_R4TFMbAsUyywRtXv4yjuu/view?usp=drive_link) |
 | BAMBI | [Single Head](https://drive.google.com/file/d/1rWP2RBt7Gxxnjm-zdHzmrVqXdGo-8XbZ/view?usp=drive_link)/[Double Head](https://drive.google.com/file/d/1ddoXnNkXm_liWDV9lfA40dHzbkbONjFv/view?usp=drive_link) | 
