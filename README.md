@@ -1,6 +1,6 @@
 # SwarmConv (Submit to XXX)
 
-## 1. Dataset
+## 1. Datasets
 
 The adopted public datasets include 4-th Anti-UAV, DMIST-60, BU-TIV, and BAMBI.
 
