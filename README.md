@@ -1,4 +1,4 @@
-# SwarmConv (Submit to XXX)
+# SwarmCZS (Submit to TPAMI)
 
 ## 1. Datasets
 
