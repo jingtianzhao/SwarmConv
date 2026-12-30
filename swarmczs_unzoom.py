@@ -126,7 +126,7 @@ class SwarmCZSUnzoom(SwarmCZS):
         p3_zoom = F.grid_sample(p3, zoom_grid, mode="bilinear", padding_mode="border", align_corners=False)
         local_zoom = self.zoom_local_conv(self.p2_fusion(torch.cat((p2_zoom, p3_zoom), dim=1)))
 
-        # 3. 解析反缩放回均匀空间，抗锯齿池化并与 P3 残差融合后送入检测头
+
         unzoomed = apply_two_strip_unzoom(local_zoom, unzoom_bundle)
         if self.anti_alias_unzoom:
             unzoomed = F.avg_pool2d(unzoomed, kernel_size=2, stride=2)
@@ -135,6 +135,3 @@ class SwarmCZSUnzoom(SwarmCZS):
         self.last_sampling_weight = weight.detach()
         self.last_sampling_grid = zoom_grid.detach()
         return self.head([feat_64])
-
-
-paper5 = SwarmCZSUnzoom
