@@ -606,6 +606,3 @@ class SwarmCZS(nn.Module):
         state = torch.load(weights_path, map_location=map_location, weights_only=True)
         filtered = {k: v for k, v in state.items() if not k.startswith(_LEGACY_UNUSED_KEYS)}
         self.load_state_dict(filtered, strict=True)
-
-
-paper5 = SwarmCZS
